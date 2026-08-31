@@ -1,0 +1,18 @@
+# knowledge/salon_faq.txt
+
+Pelooks Salon Hours: Monday to Saturday, 10 AM to 8 PM. Closed on Sundays.
+
+Services offered:
+- Haircut: $25
+- Hair coloring: $60
+- Manicure: $20
+- Pedicure: $25
+- Facial treatment: $40
+- Hair spa: $35
+
+Location: 123 Main Street, Downtown.
+
+Booking policy: Appointments can be booked up to 2 weeks in advance. 
+A 15-minute grace period is allowed for late arrivals.
+
+Cancellation policy: Please cancel at least 2 hours in advance to avoid a fee.

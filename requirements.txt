@@ -1,0 +1,8 @@
+openai-whisper
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+gtts
+python-dotenv
+streamlit

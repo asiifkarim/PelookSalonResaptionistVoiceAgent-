@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+chroma_salon_db/
+temp_output.mp3
+temp_input.wav
+.ipynb_checkpoints/
+.vscode/
+.idea/
